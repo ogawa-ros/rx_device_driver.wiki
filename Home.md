@@ -10,11 +10,11 @@ Welcome to the rx-device-driver wiki!
 ## 開発項目 / 責任者 👨‍🏭 
 | 機器 | 型番 | スクリプト名 | 責任者 | 動作試験 | 備考 |
 | :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
-| 温度計 | LakeShore | l218_temp_monitor | 逆井 | x |  |
+| 温度計 | LakeShore | l218_temp_monitor | 逆井 | o | 9/1 |
 | 真空系 | TPG261 | tpg261_vaccume_monitor | 逆井 | x |  |
-| パワーメータ | ML2437A | ml2437a_power_monitor.py | 逆井 | x |  |
+| パワーメータ | ML2437A | ml2437a_power_monitor.py | 逆井 | o | 9/1 |
 | Spectrum Analyzer| MS2830A | ms2830a_spectrum_analyzer | 逆井 | x |  |
-| Signal Generator | E8250D | e8250d_signal_generator | 逆井 | x |  |
+| Signal Generator | E8250D | e8250d_signal_generator | 逆井 | o | 9/1 |
 | おんどとり | TR71/2W | tr71/2w_ondo_monitor | 逆井 | x | 西村さんのを marge ?? |
 
 ## 開発メモ / 議事録 📓 
